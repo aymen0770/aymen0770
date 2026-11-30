@@ -1,47 +1,149 @@
+# 👨‍💻 Aymen Mokhtari
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=220&section=header&text=Aymen%20Mokhtari&fontSize=55&fontColor=58A6FF&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=230&section=header&text=Aymen%20Mokhtari&fontSize=55&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Software%20Developer&descAlignY=58&descSize=17" width="100%"/>
 
-# 🤖 Aymen Mokhtari
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Deep+Learning;Computer+Vision+Developer;Web+%26+Mobile+Development;Turning+Ideas+Into+Intelligent+Solutions)](https://git.io/typing-svg)
 
-### AI Engineer • Machine Learning • Deep Learning • Computer Vision
+<br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Machine+Learning+Engineer;Deep+Learning+%26+Computer+Vision;Web+%26+Mobile+Developer;Python+Enthusiast"/>
+**Building intelligent solutions. Exploring innovative technologies. Creating impact through code.**
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## 🚀 About Me
 
 ```python
 class AymenMokhtari:
 
-    role = [
-        "AI Engineer",
-        "Web Developer",
-        "Mobile Developer"
-    ]
+    def __init__(self):
+        self.name = "Aymen Mokhtari"
+        self.role = "AI Engineer & Software Developer"
 
-    expertise = [
-        "Machine Learning",
-        "Deep Learning",
-        "Computer Vision"
-    ]
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Computer Vision",
+            "Web Development",
+            "Mobile Development"
+        ]
 
-    languages = [
-        "Python",
-        "Java",
-        "Dart",
-        "JavaScript",
-        "PHP"
-    ]
+        self.languages = [
+            "Python", "Java", "Dart",
+            "JavaScript", "PHP"
+        ]
 
-    frameworks = [
-        "Django",
-        "Flutter"
-        "Laravel"
+        self.frameworks = [
+            "Django", "Flutter", "Laravel"
+        ]
 
-    ]
+        self.goal = "Building intelligent software that solves real-world problems"
 
-    mission = "Building intelligent software that solves real problems"
+    def say_hi(self):
+        print("Thanks for visiting my GitHub profile! Let's build something amazing.")
+
+me = AymenMokhtari()
+me.say_hi()
+```
+
+---
+
+## 🧠 Areas of Interest
+
+<div align="center">
+
+| 🤖 Artificial Intelligence | 🧬 Machine Learning |
+|:---:|:---:|
+| Intelligent Systems | Predictive Modeling |
+| 🧠 Deep Learning | 👁️ Computer Vision |
+| Neural Networks | Image Processing |
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,dart,js,php" />
+</p>
+
+### ⚙️ Frameworks & Technologies
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=django,flutter,laravel,tensorflow,pytorch,opencv" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,androidstudio,postman" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- 🤖 Exploring Artificial Intelligence and intelligent systems.
+- 🧠 Developing Machine Learning and Deep Learning projects.
+- 👁️ Working on Computer Vision applications.
+- 🌐 Building modern Web and Mobile applications.
+- 🚀 Learning new technologies and improving my development skills.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**💡 "The future belongs to those who build it with intelligence and innovation."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=120&section=footer" width="100%"/>
+
+</div>
