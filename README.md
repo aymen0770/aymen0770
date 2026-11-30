@@ -138,7 +138,7 @@ me.say_hi()
 
 <br/><br/>
 
-**💡 "The future belongs to those who build it with intelligence and innovation."**
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=120&section=footer" width="100%"/>
 
